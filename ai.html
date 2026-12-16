@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yohan Choi · Personal AI Projects</title>
+<meta name="description" content="Yohan Choi — personal AI projects: AI-assisted circuit and mechanical design with KiCad and FreeCAD, and AI-driven document automation.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+
+<div id="app" data-lang="ko">
+
+<nav class="nav" aria-label="Site">
+  <div class="wrap tabs-row">
+    <div class="tabs">
+      <a href="./"><span data-l="ko">HW 설계 이력서</span><span data-l="en">Hardware Résumé</span></a>
+      <a href="ai.html" aria-current="page"><span data-l="ko">개인 AI 프로젝트</span><span data-l="en">Personal AI Projects</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-ko" data-set="ko" aria-pressed="true">KO</button>
+      <button type="button" id="btn-en" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <a href="#projects"><span data-l="ko">프로젝트</span><span data-l="en">Projects</span></a>
+    <a href="#tools"><span data-l="ko">도구</span><span data-l="en">Tools</span></a>
+    <a href="#log"><span data-l="ko">업데이트</span><span data-l="en">Updates</span></a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="sheet">
+    <div class="docline">
+      <span>PERSONAL AI PROJECTS · ONGOING</span>
+      <span>Rev. 2026.12 · Seoul, KR</span>
+    </div>
+    <h1>
+      <span data-l="ko">개인 AI 프로젝트</span><span data-l="en">Personal AI Projects</span>
+      <small data-l="ko">HW 엔지니어가 AI로 설계 도구와 업무 방식을 바꿔 보는 실험</small>
+      <small data-l="en">A hardware engineer using AI to change design tools and workflows</small>
+    </h1>
+    <p class="lede" data-l="ko">회사 업무와 별개로 진행하는 AI 프로젝트를 모아 둔 페이지입니다. 회로·기구 설계 도구를 AI 에이전트와 연결하고, 반복되는 문서 작업을 자동화하는 일을 하고 있습니다. 진행하면서 계속 업데이트합니다.</p>
+    <p class="lede" data-l="en">AI projects I run on my own, separate from company work: connecting circuit and mechanical design tools to an AI agent, and automating repetitive document work. Updated as the work moves forward.</p>
+  </header>
+
+  <section id="projects">
+    <h2><span data-l="ko">프로젝트 — 눌러서 펼치기</span><span data-l="en">Projects — tap to expand</span></h2>
+    <div class="projects">
+
+      <!-- 새 프로젝트는 이 목록 맨 위에 <details> 블록을 복사해서 추가 (ko/en 둘 다) -->
+
+      <details id="hw-design">
+        <summary>
+          <span class="p-name"><span data-l="ko">AI 보조 HW 설계</span><span data-l="en">AI-Assisted Hardware Design</span><span class="chip">KiCad</span><span class="chip">FreeCAD</span></span>
+          <span class="p-period"><span data-l="ko">2026 – 진행 중</span><span data-l="en">2026 – present</span></span>
+          <span class="p-one" data-l="ko">KiCad(회로)·FreeCAD(기구)를 AI 에이전트와 연동해 HW 설계를 보조</span>
+          <span class="p-one" data-l="en">Connecting KiCad (circuits) and FreeCAD (mechanical) to an AI agent to assist hardware design</span>
+        </summary>
+        <div class="p-body">
+          <p class="note" data-l="ko">세부 내용은 추후 기입 예정입니다.</p>
+          <p class="note" data-l="en">Details coming soon.</p>
+        </div>
+      </details>
+
+      <details id="docs">
+        <summary>
+          <span class="p-name"><span data-l="ko">AI로 관리하는 이력서·문서 빌드</span><span data-l="en">AI-Maintained Résumé &amp; Document Build</span><span class="chip">Claude Code</span></span>
+          <span class="p-period"><span data-l="ko">2026 – 진행 중</span><span data-l="en">2026 – present</span></span>
+          <span class="p-one" data-l="ko">이 웹사이트와 국문·영문 PDF를 한 소스에서 만들고 검사하는 파이프라인</span>
+          <span class="p-one" data-l="en">One source builds and checks this site and the Korean and English PDFs</span>
+        </summary>
+        <div class="p-body">
+          <p class="note" data-l="ko">세부 내용은 추후 기입 예정입니다.</p>
+          <p class="note" data-l="en">Details coming soon.</p>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <section id="tools">
+    <h2><span data-l="ko">도구</span><span data-l="en">Tools</span></h2>
+    <div class="skills">
+      <div class="skill-group">
+        <h3><span data-l="ko">AI</span><span data-l="en">AI</span></h3>
+        <div class="tags">
+          <span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">MCP</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span data-l="ko">설계 도구</span><span data-l="en">Design Tools</span></h3>
+        <div class="tags">
+          <span class="tag">KiCad</span><span class="tag">FreeCAD</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span data-l="ko">문서·배포</span><span data-l="en">Docs &amp; Publishing</span></h3>
+        <div class="tags">
+          <span class="tag">LaTeX</span><span class="tag">GitHub Pages</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="log">
+    <h2><span data-l="ko">업데이트</span><span data-l="en">Updates</span></h2>
+    <div class="rows">
+      <!-- 새 기록은 맨 위에 추가 -->
+      <div class="row">
+        <span class="t"><span data-l="ko">개인 AI 프로젝트 페이지 개설</span><span data-l="en">Opened this page</span></span>
+        <span class="d">2026.12</span>
+        <span class="s" data-l="ko">HW 설계 이력서와 분리해 AI 프로젝트를 따로 관리하기 시작</span>
+        <span class="s" data-l="en">Split AI projects out from the hardware résumé</span>
+      </div>
+    </div>
+    <p class="note" data-l="ko">HW 경력과 연락처는 <a href="./">HW 설계 이력서</a> 페이지에 있습니다.</p>
+    <p class="note" data-l="en">Hardware experience and contact details are on the <a href="./">Hardware Résumé</a> page.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">YOHAN CHOI · PERSONAL AI PROJECTS · REV. 2026.12</div>
+</footer>
+
+</div>
+
+<script src="assets/site.js"></script>
